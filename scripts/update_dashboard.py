@@ -99,10 +99,16 @@ def render_dashboard(projects, pull_requests_by_repo):
         "[refresh workflow](.github/workflows/refresh-dashboard.yml) from the Actions tab.",
         "",
     ]
-    for repository, badges in projects.items():
+    current_owner = None
+    for repository in sorted(projects, key=lambda repo: repo.casefold().split("/")):
+        owner, name = repository.split("/")
+        if owner.casefold() != current_owner:
+            lines.extend([f"## [{owner}](https://github.com/{owner})", ""])
+            current_owner = owner.casefold()
+
+        badges = projects[repository]
         url = f"https://github.com/{repository}"
-        name = repository.split("/")[1]
-        lines.extend([f"## [{repository}]({url})", ""])
+        lines.extend([f"### [{name.translate(MARKDOWN_ENTITIES)}]({url})", ""])
         badge_links = []
         if workflow := badges.get("ci_workflow"):
             actions = f"{url}/actions/workflows/{workflow}"

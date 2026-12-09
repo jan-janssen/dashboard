@@ -6,20 +6,48 @@ Manage tracked projects in [config.yaml](config.yaml).
 
 CI badges show push builds on `main`. Pull request lists include drafts and refresh daily. You can also run the [refresh workflow](.github/workflows/refresh-dashboard.yml) from the Actions tab.
 
-## [pyiron/pysqa](https://github.com/pyiron/pysqa)
+## [jan-janssen](https://github.com/jan-janssen)
 
-[![pysqa CI on main](https://github.com/pyiron/pysqa/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/pysqa/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![pysqa docs](https://readthedocs.org/projects/pysqa/badge/?version=latest)](https://readthedocs.org/projects/pysqa/builds/)
+### [gmailsorter](https://github.com/jan-janssen/gmailsorter)
+
+[![gmailsorter CI on main](https://github.com/jan-janssen/gmailsorter/actions/workflows/unittest.yml/badge.svg?branch=main&event=push)](https://github.com/jan-janssen/gmailsorter/actions/workflows/unittest.yml?query=branch%3Amain+event%3Apush) [![gmailsorter docs](https://readthedocs.org/projects/gmailsorter/badge/?version=latest)](https://readthedocs.org/projects/gmailsorter/builds/)
+
+<details>
+<summary>Open pull requests (0)</summary>
+
+No open pull requests.
+
+</details>
+
+### [mailsort](https://github.com/jan-janssen/mailsort)
+
+[![mailsort CI on main](https://github.com/jan-janssen/mailsort/actions/workflows/unittest.yml/badge.svg?branch=main&event=push)](https://github.com/jan-janssen/mailsort/actions/workflows/unittest.yml?query=branch%3Amain+event%3Apush) [![mailsort docs](https://readthedocs.org/projects/mailsort/badge/?version=latest)](https://readthedocs.org/projects/mailsort/builds/)
 
 <details>
 <summary>Open pull requests (1)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
-| [#609](https://github.com/pyiron/pysqa/pull/609) | Bump pyyaml from 6.0.3 to 6.0.4 | Open | [Failing](https://github.com/pyiron/pysqa/pull/609/checks) |
+| [#33](https://github.com/jan-janssen/mailsort/pull/33) | Consistently call mail folders 'folder' in the API and database | Draft | [Passing](https://github.com/jan-janssen/mailsort/pull/33/checks) |
 
 </details>
 
-## [pyiron/atomistics](https://github.com/pyiron/atomistics)
+### [pyauthenticator](https://github.com/jan-janssen/pyauthenticator)
+
+[![pyauthenticator CI on main](https://github.com/jan-janssen/pyauthenticator/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/jan-janssen/pyauthenticator/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![pyauthenticator docs](https://readthedocs.org/projects/pyauthenticator/badge/?version=latest)](https://readthedocs.org/projects/pyauthenticator/builds/)
+
+<details>
+<summary>Open pull requests (1)</summary>
+
+| PR | Title | State | CI |
+| --- | --- | --- | --- |
+| [#141](https://github.com/jan-janssen/pyauthenticator/pull/141) | Bump jupyter-book from 1.0.0 to 2.2.0 | Draft | [Passing](https://github.com/jan-janssen/pyauthenticator/pull/141/checks) |
+
+</details>
+
+## [pyiron](https://github.com/pyiron)
+
+### [atomistics](https://github.com/pyiron/atomistics)
 
 [![atomistics CI on main](https://github.com/pyiron/atomistics/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/atomistics/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![atomistics docs](https://readthedocs.org/projects/atomistics/badge/?version=latest)](https://readthedocs.org/projects/atomistics/builds/)
 
@@ -32,7 +60,67 @@ CI badges show push builds on `main`. Pull request lists include drafts and refr
 
 </details>
 
-## [pyiron/structuretoolkit](https://github.com/pyiron/structuretoolkit)
+### [executorlib](https://github.com/pyiron/executorlib)
+
+[![executorlib CI on main](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![executorlib docs](https://readthedocs.org/projects/executorlib/badge/?version=latest)](https://readthedocs.org/projects/executorlib/builds/)
+
+<details>
+<summary>Open pull requests (6)</summary>
+
+| PR | Title | State | CI |
+| --- | --- | --- | --- |
+| [#1127](https://github.com/pyiron/executorlib/pull/1127) | &#91;Bug&#93; Pass max&#95;cores to TaskSchedulerBase in OneProcessTaskScheduler | Open | [Passing](https://github.com/pyiron/executorlib/pull/1127/checks) |
+| [#1130](https://github.com/pyiron/executorlib/pull/1130) | &#91;Documentation&#93; User story: harvest idle compute time with workers on an overflow queue | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1130/checks) |
+| [#1131](https://github.com/pyiron/executorlib/pull/1131) | &#91;Documentation&#93; Table to find the right approach and user story | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1131/checks) |
+| [#1129](https://github.com/pyiron/executorlib/pull/1129) | &#91;Feature&#93; Restart cancelled block allocation workers in SlurmClusterExecutor | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1129/checks) |
+| [#1073](https://github.com/pyiron/executorlib/pull/1073) | &#91;prototype&#93; asyncio control plane for BlockAllocationTaskScheduler | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1073/checks) |
+| [#1030](https://github.com/pyiron/executorlib/pull/1030) | &#91;Feature&#93; Nested executor | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1030/checks) |
+
+</details>
+
+### [lammpsparser](https://github.com/pyiron/lammpsparser)
+
+[![lammpsparser CI on main](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![lammpsparser docs](https://readthedocs.org/projects/lammpsparser/badge/?version=latest)](https://readthedocs.org/projects/lammpsparser/builds/)
+
+<details>
+<summary>Open pull requests (4)</summary>
+
+| PR | Title | State | CI |
+| --- | --- | --- | --- |
+| [#371](https://github.com/pyiron/lammpsparser/pull/371) | Add MLIP compatibility module | Open | [Passing](https://github.com/pyiron/lammpsparser/pull/371/checks) |
+| [#310](https://github.com/pyiron/lammpsparser/pull/310) | Adding Potential deduplication | Open | [No checks](https://github.com/pyiron/lammpsparser/pull/310/checks) |
+| [#271](https://github.com/pyiron/lammpsparser/pull/271) | Lammps function water | Draft | [No checks](https://github.com/pyiron/lammpsparser/pull/271/checks) |
+| [#267](https://github.com/pyiron/lammpsparser/pull/267) | Add interactive version of LAMMPS function | Draft | [No checks](https://github.com/pyiron/lammpsparser/pull/267/checks) |
+
+</details>
+
+### [pylammpsmpi](https://github.com/pyiron/pylammpsmpi)
+
+[![pylammpsmpi CI on main](https://github.com/pyiron/pylammpsmpi/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/pylammpsmpi/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![pylammpsmpi docs](https://readthedocs.org/projects/pylammpsmpi/badge/?version=latest)](https://readthedocs.org/projects/pylammpsmpi/builds/)
+
+<details>
+<summary>Open pull requests (1)</summary>
+
+| PR | Title | State | CI |
+| --- | --- | --- | --- |
+| [#478](https://github.com/pyiron/pylammpsmpi/pull/478) | &#91;Bug&#93; Add tests for kokkos | Draft | [Failing](https://github.com/pyiron/pylammpsmpi/pull/478/checks) |
+
+</details>
+
+### [pysqa](https://github.com/pyiron/pysqa)
+
+[![pysqa CI on main](https://github.com/pyiron/pysqa/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/pysqa/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![pysqa docs](https://readthedocs.org/projects/pysqa/badge/?version=latest)](https://readthedocs.org/projects/pysqa/builds/)
+
+<details>
+<summary>Open pull requests (1)</summary>
+
+| PR | Title | State | CI |
+| --- | --- | --- | --- |
+| [#609](https://github.com/pyiron/pysqa/pull/609) | Bump pyyaml from 6.0.3 to 6.0.4 | Open | [Failing](https://github.com/pyiron/pysqa/pull/609/checks) |
+
+</details>
+
+### [structuretoolkit](https://github.com/pyiron/structuretoolkit)
 
 [![structuretoolkit CI on main](https://github.com/pyiron/structuretoolkit/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/structuretoolkit/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![structuretoolkit docs](https://readthedocs.org/projects/structuretoolkit/badge/?version=latest)](https://readthedocs.org/projects/structuretoolkit/builds/)
 
@@ -51,36 +139,7 @@ CI badges show push builds on `main`. Pull request lists include drafts and refr
 
 </details>
 
-## [pyiron/lammpsparser](https://github.com/pyiron/lammpsparser)
-
-[![lammpsparser CI on main](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![lammpsparser docs](https://readthedocs.org/projects/lammpsparser/badge/?version=latest)](https://readthedocs.org/projects/lammpsparser/builds/)
-
-<details>
-<summary>Open pull requests (4)</summary>
-
-| PR | Title | State | CI |
-| --- | --- | --- | --- |
-| [#371](https://github.com/pyiron/lammpsparser/pull/371) | Add MLIP compatibility module | Open | [Passing](https://github.com/pyiron/lammpsparser/pull/371/checks) |
-| [#310](https://github.com/pyiron/lammpsparser/pull/310) | Adding Potential deduplication | Open | [No checks](https://github.com/pyiron/lammpsparser/pull/310/checks) |
-| [#271](https://github.com/pyiron/lammpsparser/pull/271) | Lammps function water | Draft | [No checks](https://github.com/pyiron/lammpsparser/pull/271/checks) |
-| [#267](https://github.com/pyiron/lammpsparser/pull/267) | Add interactive version of LAMMPS function | Draft | [No checks](https://github.com/pyiron/lammpsparser/pull/267/checks) |
-
-</details>
-
-## [pyiron/pylammpsmpi](https://github.com/pyiron/pylammpsmpi)
-
-[![pylammpsmpi CI on main](https://github.com/pyiron/pylammpsmpi/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/pylammpsmpi/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![pylammpsmpi docs](https://readthedocs.org/projects/pylammpsmpi/badge/?version=latest)](https://readthedocs.org/projects/pylammpsmpi/builds/)
-
-<details>
-<summary>Open pull requests (1)</summary>
-
-| PR | Title | State | CI |
-| --- | --- | --- | --- |
-| [#478](https://github.com/pyiron/pylammpsmpi/pull/478) | &#91;Bug&#93; Add tests for kokkos | Draft | [Failing](https://github.com/pyiron/pylammpsmpi/pull/478/checks) |
-
-</details>
-
-## [pyiron/vaspparser](https://github.com/pyiron/vaspparser)
+### [vaspparser](https://github.com/pyiron/vaspparser)
 
 [![vaspparser CI on main](https://github.com/pyiron/vaspparser/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/vaspparser/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![vaspparser docs](https://readthedocs.org/projects/vaspparser/badge/?version=latest)](https://readthedocs.org/projects/vaspparser/builds/)
 
@@ -91,60 +150,5 @@ CI badges show push builds on `main`. Pull request lists include drafts and refr
 | --- | --- | --- | --- |
 | [#13](https://github.com/pyiron/vaspparser/pull/13) | Benchmark pymatgen notebook | Draft | [No checks](https://github.com/pyiron/vaspparser/pull/13/checks) |
 | [#86](https://github.com/pyiron/vaspparser/pull/86) | adding a test file for vasp md calculations using vasp64 | Draft | [No checks](https://github.com/pyiron/vaspparser/pull/86/checks) |
-
-</details>
-
-## [pyiron/executorlib](https://github.com/pyiron/executorlib)
-
-[![executorlib CI on main](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![executorlib docs](https://readthedocs.org/projects/executorlib/badge/?version=latest)](https://readthedocs.org/projects/executorlib/builds/)
-
-<details>
-<summary>Open pull requests (6)</summary>
-
-| PR | Title | State | CI |
-| --- | --- | --- | --- |
-| [#1127](https://github.com/pyiron/executorlib/pull/1127) | &#91;Bug&#93; Pass max&#95;cores to TaskSchedulerBase in OneProcessTaskScheduler | Open | [Passing](https://github.com/pyiron/executorlib/pull/1127/checks) |
-| [#1130](https://github.com/pyiron/executorlib/pull/1130) | &#91;Documentation&#93; User story: harvest idle compute time with workers on an overflow queue | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1130/checks) |
-| [#1131](https://github.com/pyiron/executorlib/pull/1131) | &#91;Documentation&#93; Table to find the right approach and user story | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1131/checks) |
-| [#1129](https://github.com/pyiron/executorlib/pull/1129) | &#91;Feature&#93; Restart cancelled block allocation workers in SlurmClusterExecutor | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1129/checks) |
-| [#1073](https://github.com/pyiron/executorlib/pull/1073) | &#91;prototype&#93; asyncio control plane for BlockAllocationTaskScheduler | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1073/checks) |
-| [#1030](https://github.com/pyiron/executorlib/pull/1030) | &#91;Feature&#93; Nested executor | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1030/checks) |
-
-</details>
-
-## [jan-janssen/gmailsorter](https://github.com/jan-janssen/gmailsorter)
-
-[![gmailsorter CI on main](https://github.com/jan-janssen/gmailsorter/actions/workflows/unittest.yml/badge.svg?branch=main&event=push)](https://github.com/jan-janssen/gmailsorter/actions/workflows/unittest.yml?query=branch%3Amain+event%3Apush) [![gmailsorter docs](https://readthedocs.org/projects/gmailsorter/badge/?version=latest)](https://readthedocs.org/projects/gmailsorter/builds/)
-
-<details>
-<summary>Open pull requests (0)</summary>
-
-No open pull requests.
-
-</details>
-
-## [jan-janssen/mailsort](https://github.com/jan-janssen/mailsort)
-
-[![mailsort CI on main](https://github.com/jan-janssen/mailsort/actions/workflows/unittest.yml/badge.svg?branch=main&event=push)](https://github.com/jan-janssen/mailsort/actions/workflows/unittest.yml?query=branch%3Amain+event%3Apush) [![mailsort docs](https://readthedocs.org/projects/mailsort/badge/?version=latest)](https://readthedocs.org/projects/mailsort/builds/)
-
-<details>
-<summary>Open pull requests (1)</summary>
-
-| PR | Title | State | CI |
-| --- | --- | --- | --- |
-| [#33](https://github.com/jan-janssen/mailsort/pull/33) | Consistently call mail folders 'folder' in the API and database | Draft | [Passing](https://github.com/jan-janssen/mailsort/pull/33/checks) |
-
-</details>
-
-## [jan-janssen/pyauthenticator](https://github.com/jan-janssen/pyauthenticator)
-
-[![pyauthenticator CI on main](https://github.com/jan-janssen/pyauthenticator/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/jan-janssen/pyauthenticator/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![pyauthenticator docs](https://readthedocs.org/projects/pyauthenticator/badge/?version=latest)](https://readthedocs.org/projects/pyauthenticator/builds/)
-
-<details>
-<summary>Open pull requests (1)</summary>
-
-| PR | Title | State | CI |
-| --- | --- | --- | --- |
-| [#141](https://github.com/jan-janssen/pyauthenticator/pull/141) | Bump jupyter-book from 1.0.0 to 2.2.0 | Draft | [Passing](https://github.com/jan-janssen/pyauthenticator/pull/141/checks) |
 
 </details>
