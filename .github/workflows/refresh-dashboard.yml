@@ -9,8 +9,8 @@ on:
     paths:
       - .github/workflows/refresh-dashboard.yml
       - config.yaml
-      - requirements.txt
-      - scripts/update_dashboard.py
+      - .github/requirements.txt
+      - .github/update_dashboard.py
 
 permissions:
   contents: write
@@ -37,7 +37,9 @@ jobs:
       - name: Generate README
         env:
           GH_TOKEN: ${{ secrets.DASHBOARD_READ_TOKEN || github.token }}
-        run: uv run --no-project --no-python-downloads --with-requirements requirements.txt python3 scripts/update_dashboard.py
+        run: >-
+          uv run --no-project --no-python-downloads
+          --with-requirements .github/requirements.txt python3 .github/update_dashboard.py
       - name: Commit updated dashboard
         run: |
           if git diff --quiet -- README.md; then
