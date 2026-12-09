@@ -128,11 +128,10 @@ No open pull requests.
 [![mailsort CI on main](https://github.com/jan-janssen/mailsort/actions/workflows/unittest.yml/badge.svg?branch=main&event=push)](https://github.com/jan-janssen/mailsort/actions/workflows/unittest.yml?query=branch%3Amain+event%3Apush) [![mailsort docs](https://readthedocs.org/projects/mailsort/badge/?version=latest)](https://readthedocs.org/projects/mailsort/builds/)
 
 <details>
-<summary>Open pull requests (2)</summary>
+<summary>Open pull requests (1)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
-| [#36](https://github.com/jan-janssen/mailsort/pull/36) | &#91;pre-commit.ci&#93; pre-commit autoupdate | Open | [Passing](https://github.com/jan-janssen/mailsort/pull/36/checks) |
 | [#33](https://github.com/jan-janssen/mailsort/pull/33) | Consistently call mail folders 'folder' in the API and database | Draft | [Passing](https://github.com/jan-janssen/mailsort/pull/33/checks) |
 
 </details>
