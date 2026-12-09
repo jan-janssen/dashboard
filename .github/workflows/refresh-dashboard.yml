@@ -1,0 +1,49 @@
+name: Refresh dashboard
+
+on:
+  schedule:
+    - cron: '17 11 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/refresh-dashboard.yml
+      - config.yaml
+      - requirements.txt
+      - scripts/update_dashboard.py
+
+permissions:
+  contents: write
+  pull-requests: read
+  checks: read
+  statuses: read
+
+concurrency:
+  group: refresh-dashboard
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Generate README
+        env:
+          GH_TOKEN: ${{ secrets.DASHBOARD_READ_TOKEN || github.token }}
+        run: |
+          python3 -m venv "$RUNNER_TEMP/dashboard-venv"
+          "$RUNNER_TEMP/dashboard-venv/bin/python" -m pip install -r requirements.txt
+          "$RUNNER_TEMP/dashboard-venv/bin/python" scripts/update_dashboard.py
+      - name: Commit updated dashboard
+        run: |
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git commit -m "Refresh pull request dashboard"
+          git push

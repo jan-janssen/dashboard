@@ -1,0 +1,33 @@
+# Add or remove projects under repositories. Keys are GitHub owner/repo names.
+# Both badge fields are optional. Use the workflow filename and the Read the Docs project slug.
+repositories:
+  pyiron/pysqa:
+    ci_workflow: pipeline.yml
+    readthedocs: pysqa
+  pyiron/atomistics:
+    ci_workflow: pipeline.yml
+    readthedocs: atomistics
+  pyiron/structuretoolkit:
+    ci_workflow: pipeline.yml
+    readthedocs: structuretoolkit
+  pyiron/lammpsparser:
+    ci_workflow: pipeline.yml
+    readthedocs: lammpsparser
+  pyiron/pylammpsmpi:
+    ci_workflow: pipeline.yml
+    readthedocs: pylammpsmpi
+  pyiron/vaspparser:
+    ci_workflow: pipeline.yml
+    readthedocs: vaspparser
+  pyiron/executorlib:
+    ci_workflow: pipeline.yml
+    readthedocs: executorlib
+  jan-janssen/gmailsorter:
+    ci_workflow: unittest.yml
+    readthedocs: gmailsorter
+  jan-janssen/mailsort:
+    ci_workflow: unittest.yml
+    readthedocs: mailsort
+  jan-janssen/pyauthenticator:
+    ci_workflow: pipeline.yml
+    readthedocs: pyauthenticator
