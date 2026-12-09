@@ -3,6 +3,7 @@
 import json
 import re
 import subprocess
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import yaml
@@ -155,13 +156,18 @@ def main():
         raise SystemExit(f"Could not load config.yaml: {error}") from error
 
     pull_requests_by_repo = {}
-    for repository in projects:
-        try:
-            pull_requests_by_repo[repository] = open_pull_requests(repository)
-        except subprocess.CalledProcessError as error:
-            raise SystemExit(
-                f"Could not refresh {repository}: {error.stderr.strip()}"
-            ) from error
+    with ThreadPoolExecutor(max_workers=4) as executor:
+        requests = {
+            repository: executor.submit(open_pull_requests, repository)
+            for repository in projects
+        }
+        for repository, request in requests.items():
+            try:
+                pull_requests_by_repo[repository] = request.result()
+            except subprocess.CalledProcessError as error:
+                raise SystemExit(
+                    f"Could not refresh {repository}: {error.stderr.strip()}"
+                ) from error
     readme = ROOT / "README.md"
     readme.write_text(render_dashboard(projects, pull_requests_by_repo), encoding="utf-8")
 

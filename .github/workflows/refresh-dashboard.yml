@@ -30,13 +30,14 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.repository.default_branch }}
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: '0.13.13'
+          enable-cache: false
       - name: Generate README
         env:
           GH_TOKEN: ${{ secrets.DASHBOARD_READ_TOKEN || github.token }}
-        run: |
-          python3 -m venv "$RUNNER_TEMP/dashboard-venv"
-          "$RUNNER_TEMP/dashboard-venv/bin/python" -m pip install -r requirements.txt
-          "$RUNNER_TEMP/dashboard-venv/bin/python" scripts/update_dashboard.py
+        run: uv run --no-project --no-python-downloads --with-requirements requirements.txt python3 scripts/update_dashboard.py
       - name: Commit updated dashboard
         run: |
           if git diff --quiet -- README.md; then
