@@ -65,10 +65,11 @@ No open pull requests.
 [![executorlib CI on main](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![executorlib docs](https://readthedocs.org/projects/executorlib/badge/?version=latest)](https://readthedocs.org/projects/executorlib/builds/)
 
 <details>
-<summary>Open pull requests (6)</summary>
+<summary>Open pull requests (7)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#1133](https://github.com/pyiron/executorlib/pull/1133) | &#91;Bug&#93; Make cache key hashing deterministic for dynamically defined classes | Open | [Failing](https://github.com/pyiron/executorlib/pull/1133/checks) |
 | [#1127](https://github.com/pyiron/executorlib/pull/1127) | &#91;Bug&#93; Pass max&#95;cores to TaskSchedulerBase in OneProcessTaskScheduler | Open | [Passing](https://github.com/pyiron/executorlib/pull/1127/checks) |
 | [#1130](https://github.com/pyiron/executorlib/pull/1130) | &#91;Documentation&#93; User story: harvest idle compute time with workers on an overflow queue | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1130/checks) |
 | [#1131](https://github.com/pyiron/executorlib/pull/1131) | &#91;Documentation&#93; Table to find the right approach and user story | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1131/checks) |
@@ -125,10 +126,11 @@ No open pull requests.
 [![structuretoolkit CI on main](https://github.com/pyiron/structuretoolkit/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/structuretoolkit/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![structuretoolkit docs](https://readthedocs.org/projects/structuretoolkit/badge/?version=latest)](https://readthedocs.org/projects/structuretoolkit/builds/)
 
 <details>
-<summary>Open pull requests (7)</summary>
+<summary>Open pull requests (8)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#591](https://github.com/pyiron/structuretoolkit/pull/591) | Call generate&#95;equivalent&#95;points in analyse.get&#95;equivalent&#95;points | Open | [Passing](https://github.com/pyiron/structuretoolkit/pull/591/checks) |
 | [#570](https://github.com/pyiron/structuretoolkit/pull/570) | Upgrade Python version from 3.14 to 3.15 in CI | Draft | [Failing](https://github.com/pyiron/structuretoolkit/pull/570/checks) |
 | [#459](https://github.com/pyiron/structuretoolkit/pull/459) | stepped-slab generation with bulk-to-slab atom mapping, fractional filtering, and robust supercell construction | Draft | [Passing](https://github.com/pyiron/structuretoolkit/pull/459/checks) |
 | [#184](https://github.com/pyiron/structuretoolkit/pull/184) | Create mesh visualization | Draft | [No checks](https://github.com/pyiron/structuretoolkit/pull/184/checks) |
