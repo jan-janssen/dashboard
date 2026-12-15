@@ -24,10 +24,11 @@ No open pull requests.
 [![mailsort CI on main](https://github.com/jan-janssen/mailsort/actions/workflows/unittest.yml/badge.svg?branch=main&event=push)](https://github.com/jan-janssen/mailsort/actions/workflows/unittest.yml?query=branch%3Amain+event%3Apush) [![mailsort docs](https://readthedocs.org/projects/mailsort/badge/?version=latest)](https://readthedocs.org/projects/mailsort/builds/)
 
 <details>
-<summary>Open pull requests (1)</summary>
+<summary>Open pull requests (2)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#37](https://github.com/jan-janssen/mailsort/pull/37) | &#91;pre-commit.ci&#93; pre-commit autoupdate | Open | [Passing](https://github.com/jan-janssen/mailsort/pull/37/checks) |
 | [#33](https://github.com/jan-janssen/mailsort/pull/33) | Consistently call mail folders 'folder' in the API and database | Draft | [Passing](https://github.com/jan-janssen/mailsort/pull/33/checks) |
 
 </details>
@@ -65,16 +66,11 @@ No open pull requests.
 [![executorlib CI on main](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![executorlib docs](https://readthedocs.org/projects/executorlib/badge/?version=latest)](https://readthedocs.org/projects/executorlib/builds/)
 
 <details>
-<summary>Open pull requests (8)</summary>
+<summary>Open pull requests (3)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
-| [#1135](https://github.com/pyiron/executorlib/pull/1135) | Resubmit tasks whose queue job failed without output | Open | [Passing](https://github.com/pyiron/executorlib/pull/1135/checks) |
-| [#1133](https://github.com/pyiron/executorlib/pull/1133) | &#91;Bug&#93; Make cache key hashing deterministic for dynamically defined classes | Open | [Failing](https://github.com/pyiron/executorlib/pull/1133/checks) |
-| [#1127](https://github.com/pyiron/executorlib/pull/1127) | &#91;Bug&#93; Pass max&#95;cores to TaskSchedulerBase in OneProcessTaskScheduler | Open | [Passing](https://github.com/pyiron/executorlib/pull/1127/checks) |
-| [#1130](https://github.com/pyiron/executorlib/pull/1130) | &#91;Documentation&#93; User story: harvest idle compute time with workers on an overflow queue | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1130/checks) |
-| [#1131](https://github.com/pyiron/executorlib/pull/1131) | &#91;Documentation&#93; Table to find the right approach and user story | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1131/checks) |
-| [#1129](https://github.com/pyiron/executorlib/pull/1129) | &#91;Feature&#93; Restart cancelled block allocation workers in SlurmClusterExecutor | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1129/checks) |
+| [#1133](https://github.com/pyiron/executorlib/pull/1133) | &#91;Bug&#93; Make cache key hashing deterministic for dynamically defined classes | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1133/checks) |
 | [#1073](https://github.com/pyiron/executorlib/pull/1073) | &#91;prototype&#93; asyncio control plane for BlockAllocationTaskScheduler | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1073/checks) |
 | [#1030](https://github.com/pyiron/executorlib/pull/1030) | &#91;Feature&#93; Nested executor | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1030/checks) |
 
