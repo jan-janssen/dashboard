@@ -81,12 +81,14 @@ No open pull requests.
 [![lammpsparser CI on main](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![lammpsparser docs](https://readthedocs.org/projects/lammpsparser/badge/?version=latest)](https://readthedocs.org/projects/lammpsparser/builds/)
 
 <details>
-<summary>Open pull requests (4)</summary>
+<summary>Open pull requests (6)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
-| [#371](https://github.com/pyiron/lammpsparser/pull/371) | Add MLIP compatibility module | Open | [Passing](https://github.com/pyiron/lammpsparser/pull/371/checks) |
-| [#310](https://github.com/pyiron/lammpsparser/pull/310) | Adding Potential deduplication | Open | [No checks](https://github.com/pyiron/lammpsparser/pull/310/checks) |
+| [#423](https://github.com/pyiron/lammpsparser/pull/423) | Add a standalone LammpsInteractive class for persistent simulations | Draft | [Passing](https://github.com/pyiron/lammpsparser/pull/423/checks) |
+| [#427](https://github.com/pyiron/lammpsparser/pull/427) | Define algebra of potentials | Draft | [Failing](https://github.com/pyiron/lammpsparser/pull/427/checks) |
+| [#371](https://github.com/pyiron/lammpsparser/pull/371) | Add MLIP compatibility module | Draft | [Passing](https://github.com/pyiron/lammpsparser/pull/371/checks) |
+| [#310](https://github.com/pyiron/lammpsparser/pull/310) | Adding Potential deduplication | Draft | [No checks](https://github.com/pyiron/lammpsparser/pull/310/checks) |
 | [#271](https://github.com/pyiron/lammpsparser/pull/271) | Lammps function water | Draft | [No checks](https://github.com/pyiron/lammpsparser/pull/271/checks) |
 | [#267](https://github.com/pyiron/lammpsparser/pull/267) | Add interactive version of LAMMPS function | Draft | [No checks](https://github.com/pyiron/lammpsparser/pull/267/checks) |
 
@@ -123,11 +125,10 @@ No open pull requests.
 [![structuretoolkit CI on main](https://github.com/pyiron/structuretoolkit/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/structuretoolkit/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![structuretoolkit docs](https://readthedocs.org/projects/structuretoolkit/badge/?version=latest)](https://readthedocs.org/projects/structuretoolkit/builds/)
 
 <details>
-<summary>Open pull requests (8)</summary>
+<summary>Open pull requests (7)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
-| [#591](https://github.com/pyiron/structuretoolkit/pull/591) | Call generate&#95;equivalent&#95;points in analyse.get&#95;equivalent&#95;points | Open | [Passing](https://github.com/pyiron/structuretoolkit/pull/591/checks) |
 | [#570](https://github.com/pyiron/structuretoolkit/pull/570) | Upgrade Python version from 3.14 to 3.15 in CI | Draft | [Failing](https://github.com/pyiron/structuretoolkit/pull/570/checks) |
 | [#459](https://github.com/pyiron/structuretoolkit/pull/459) | stepped-slab generation with bulk-to-slab atom mapping, fractional filtering, and robust supercell construction | Draft | [Passing](https://github.com/pyiron/structuretoolkit/pull/459/checks) |
 | [#184](https://github.com/pyiron/structuretoolkit/pull/184) | Create mesh visualization | Draft | [No checks](https://github.com/pyiron/structuretoolkit/pull/184/checks) |
