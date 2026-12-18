@@ -85,7 +85,7 @@ No open pull requests.
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
-| [#430](https://github.com/pyiron/lammpsparser/pull/430) | Use ASE to write atomic and charge LAMMPS data files | Open | [Failing](https://github.com/pyiron/lammpsparser/pull/430/checks) |
+| [#430](https://github.com/pyiron/lammpsparser/pull/430) | Use ASE to write atomic and charge LAMMPS data files | Draft | [Failing](https://github.com/pyiron/lammpsparser/pull/430/checks) |
 | [#427](https://github.com/pyiron/lammpsparser/pull/427) | Define algebra of potentials | Open | [Failing](https://github.com/pyiron/lammpsparser/pull/427/checks) |
 | [#423](https://github.com/pyiron/lammpsparser/pull/423) | Add a standalone LammpsInteractive class for persistent simulations | Draft | [Passing](https://github.com/pyiron/lammpsparser/pull/423/checks) |
 | [#371](https://github.com/pyiron/lammpsparser/pull/371) | Add MLIP compatibility module | Draft | [Passing](https://github.com/pyiron/lammpsparser/pull/371/checks) |
@@ -113,11 +113,9 @@ No open pull requests.
 [![pysqa CI on main](https://github.com/pyiron/pysqa/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/pysqa/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![pysqa docs](https://readthedocs.org/projects/pysqa/badge/?version=latest)](https://readthedocs.org/projects/pysqa/builds/)
 
 <details>
-<summary>Open pull requests (1)</summary>
+<summary>Open pull requests (0)</summary>
 
-| PR | Title | State | CI |
-| --- | --- | --- | --- |
-| [#609](https://github.com/pyiron/pysqa/pull/609) | Bump pyyaml from 6.0.3 to 6.0.4 | Open | [Failing](https://github.com/pyiron/pysqa/pull/609/checks) |
+No open pull requests.
 
 </details>
 
