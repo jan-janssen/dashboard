@@ -85,8 +85,8 @@ No open pull requests.
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
-| [#430](https://github.com/pyiron/lammpsparser/pull/430) | Use ASE to write atomic and charge LAMMPS data files | Draft | [Failing](https://github.com/pyiron/lammpsparser/pull/430/checks) |
 | [#427](https://github.com/pyiron/lammpsparser/pull/427) | Define algebra of potentials | Open | [Failing](https://github.com/pyiron/lammpsparser/pull/427/checks) |
+| [#430](https://github.com/pyiron/lammpsparser/pull/430) | Use ASE to write atomic and charge LAMMPS data files | Draft | [Failing](https://github.com/pyiron/lammpsparser/pull/430/checks) |
 | [#423](https://github.com/pyiron/lammpsparser/pull/423) | Add a standalone LammpsInteractive class for persistent simulations | Draft | [Passing](https://github.com/pyiron/lammpsparser/pull/423/checks) |
 | [#371](https://github.com/pyiron/lammpsparser/pull/371) | Add MLIP compatibility module | Draft | [Passing](https://github.com/pyiron/lammpsparser/pull/371/checks) |
 | [#310](https://github.com/pyiron/lammpsparser/pull/310) | Adding Potential deduplication | Draft | [No checks](https://github.com/pyiron/lammpsparser/pull/310/checks) |
