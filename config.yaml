@@ -4,30 +4,40 @@ repositories:
   pyiron/pysqa:
     ci_workflow: pipeline.yml
     readthedocs: pysqa
+    coverage: codecov
   pyiron/atomistics:
     ci_workflow: pipeline.yml
     readthedocs: atomistics
+    coverage: codecov
   pyiron/structuretoolkit:
     ci_workflow: pipeline.yml
     readthedocs: structuretoolkit
+    coverage: codecov
   pyiron/lammpsparser:
     ci_workflow: pipeline.yml
     readthedocs: lammpsparser
+    coverage: codecov
   pyiron/pylammpsmpi:
     ci_workflow: pipeline.yml
     readthedocs: pylammpsmpi
+    coverage: codecov
   pyiron/vaspparser:
     ci_workflow: pipeline.yml
     readthedocs: vaspparser
+    coverage: codecov
   pyiron/executorlib:
     ci_workflow: pipeline.yml
     readthedocs: executorlib
+    coverage: codecov
   jan-janssen/gmailsorter:
     ci_workflow: unittest.yml
     readthedocs: gmailsorter
+    coverage: codecov
   jan-janssen/mailsort:
     ci_workflow: unittest.yml
     readthedocs: mailsort
+    coverage: codecov
   jan-janssen/pyauthenticator:
     ci_workflow: pipeline.yml
     readthedocs: pyauthenticator
+    coverage: codecov

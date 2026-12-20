@@ -10,7 +10,7 @@ CI badges show push builds on `main`. Pull request lists include drafts and refr
 
 ### [gmailsorter](https://github.com/jan-janssen/gmailsorter)
 
-[![gmailsorter CI on main](https://github.com/jan-janssen/gmailsorter/actions/workflows/unittest.yml/badge.svg?branch=main&event=push)](https://github.com/jan-janssen/gmailsorter/actions/workflows/unittest.yml?query=branch%3Amain+event%3Apush) [![gmailsorter docs](https://readthedocs.org/projects/gmailsorter/badge/?version=latest)](https://readthedocs.org/projects/gmailsorter/builds/)
+[![gmailsorter CI on main](https://github.com/jan-janssen/gmailsorter/actions/workflows/unittest.yml/badge.svg?branch=main&event=push)](https://github.com/jan-janssen/gmailsorter/actions/workflows/unittest.yml?query=branch%3Amain+event%3Apush) [![gmailsorter docs](https://readthedocs.org/projects/gmailsorter/badge/?version=latest)](https://readthedocs.org/projects/gmailsorter/builds/) [![gmailsorter coverage](https://codecov.io/gh/jan-janssen/gmailsorter/graph/badge.svg)](https://codecov.io/gh/jan-janssen/gmailsorter)
 
 <details>
 <summary>Open pull requests (0)</summary>
@@ -21,7 +21,7 @@ No open pull requests.
 
 ### [mailsort](https://github.com/jan-janssen/mailsort)
 
-[![mailsort CI on main](https://github.com/jan-janssen/mailsort/actions/workflows/unittest.yml/badge.svg?branch=main&event=push)](https://github.com/jan-janssen/mailsort/actions/workflows/unittest.yml?query=branch%3Amain+event%3Apush) [![mailsort docs](https://readthedocs.org/projects/mailsort/badge/?version=latest)](https://readthedocs.org/projects/mailsort/builds/)
+[![mailsort CI on main](https://github.com/jan-janssen/mailsort/actions/workflows/unittest.yml/badge.svg?branch=main&event=push)](https://github.com/jan-janssen/mailsort/actions/workflows/unittest.yml?query=branch%3Amain+event%3Apush) [![mailsort docs](https://readthedocs.org/projects/mailsort/badge/?version=latest)](https://readthedocs.org/projects/mailsort/builds/) [![mailsort coverage](https://codecov.io/gh/jan-janssen/mailsort/graph/badge.svg)](https://codecov.io/gh/jan-janssen/mailsort)
 
 <details>
 <summary>Open pull requests (2)</summary>
@@ -35,7 +35,7 @@ No open pull requests.
 
 ### [pyauthenticator](https://github.com/jan-janssen/pyauthenticator)
 
-[![pyauthenticator CI on main](https://github.com/jan-janssen/pyauthenticator/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/jan-janssen/pyauthenticator/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![pyauthenticator docs](https://readthedocs.org/projects/pyauthenticator/badge/?version=latest)](https://readthedocs.org/projects/pyauthenticator/builds/)
+[![pyauthenticator CI on main](https://github.com/jan-janssen/pyauthenticator/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/jan-janssen/pyauthenticator/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![pyauthenticator docs](https://readthedocs.org/projects/pyauthenticator/badge/?version=latest)](https://readthedocs.org/projects/pyauthenticator/builds/) [![pyauthenticator coverage](https://codecov.io/gh/jan-janssen/pyauthenticator/graph/badge.svg)](https://codecov.io/gh/jan-janssen/pyauthenticator)
 
 <details>
 <summary>Open pull requests (1)</summary>
@@ -50,7 +50,7 @@ No open pull requests.
 
 ### [atomistics](https://github.com/pyiron/atomistics)
 
-[![atomistics CI on main](https://github.com/pyiron/atomistics/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/atomistics/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![atomistics docs](https://readthedocs.org/projects/atomistics/badge/?version=latest)](https://readthedocs.org/projects/atomistics/builds/)
+[![atomistics CI on main](https://github.com/pyiron/atomistics/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/atomistics/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![atomistics docs](https://readthedocs.org/projects/atomistics/badge/?version=latest)](https://readthedocs.org/projects/atomistics/builds/) [![atomistics coverage](https://codecov.io/gh/pyiron/atomistics/graph/badge.svg)](https://codecov.io/gh/pyiron/atomistics)
 
 <details>
 <summary>Open pull requests (1)</summary>
@@ -63,7 +63,7 @@ No open pull requests.
 
 ### [executorlib](https://github.com/pyiron/executorlib)
 
-[![executorlib CI on main](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![executorlib docs](https://readthedocs.org/projects/executorlib/badge/?version=latest)](https://readthedocs.org/projects/executorlib/builds/)
+[![executorlib CI on main](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![executorlib docs](https://readthedocs.org/projects/executorlib/badge/?version=latest)](https://readthedocs.org/projects/executorlib/builds/) [![executorlib coverage](https://codecov.io/gh/pyiron/executorlib/graph/badge.svg)](https://codecov.io/gh/pyiron/executorlib)
 
 <details>
 <summary>Open pull requests (3)</summary>
@@ -78,7 +78,7 @@ No open pull requests.
 
 ### [lammpsparser](https://github.com/pyiron/lammpsparser)
 
-[![lammpsparser CI on main](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![lammpsparser docs](https://readthedocs.org/projects/lammpsparser/badge/?version=latest)](https://readthedocs.org/projects/lammpsparser/builds/)
+[![lammpsparser CI on main](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![lammpsparser docs](https://readthedocs.org/projects/lammpsparser/badge/?version=latest)](https://readthedocs.org/projects/lammpsparser/builds/) [![lammpsparser coverage](https://codecov.io/gh/pyiron/lammpsparser/graph/badge.svg)](https://codecov.io/gh/pyiron/lammpsparser)
 
 <details>
 <summary>Open pull requests (7)</summary>
@@ -97,7 +97,7 @@ No open pull requests.
 
 ### [pylammpsmpi](https://github.com/pyiron/pylammpsmpi)
 
-[![pylammpsmpi CI on main](https://github.com/pyiron/pylammpsmpi/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/pylammpsmpi/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![pylammpsmpi docs](https://readthedocs.org/projects/pylammpsmpi/badge/?version=latest)](https://readthedocs.org/projects/pylammpsmpi/builds/)
+[![pylammpsmpi CI on main](https://github.com/pyiron/pylammpsmpi/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/pylammpsmpi/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![pylammpsmpi docs](https://readthedocs.org/projects/pylammpsmpi/badge/?version=latest)](https://readthedocs.org/projects/pylammpsmpi/builds/) [![pylammpsmpi coverage](https://codecov.io/gh/pyiron/pylammpsmpi/graph/badge.svg)](https://codecov.io/gh/pyiron/pylammpsmpi)
 
 <details>
 <summary>Open pull requests (1)</summary>
@@ -110,7 +110,7 @@ No open pull requests.
 
 ### [pysqa](https://github.com/pyiron/pysqa)
 
-[![pysqa CI on main](https://github.com/pyiron/pysqa/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/pysqa/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![pysqa docs](https://readthedocs.org/projects/pysqa/badge/?version=latest)](https://readthedocs.org/projects/pysqa/builds/)
+[![pysqa CI on main](https://github.com/pyiron/pysqa/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/pysqa/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![pysqa docs](https://readthedocs.org/projects/pysqa/badge/?version=latest)](https://readthedocs.org/projects/pysqa/builds/) [![pysqa coverage](https://codecov.io/gh/pyiron/pysqa/graph/badge.svg)](https://codecov.io/gh/pyiron/pysqa)
 
 <details>
 <summary>Open pull requests (0)</summary>
@@ -121,7 +121,7 @@ No open pull requests.
 
 ### [structuretoolkit](https://github.com/pyiron/structuretoolkit)
 
-[![structuretoolkit CI on main](https://github.com/pyiron/structuretoolkit/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/structuretoolkit/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![structuretoolkit docs](https://readthedocs.org/projects/structuretoolkit/badge/?version=latest)](https://readthedocs.org/projects/structuretoolkit/builds/)
+[![structuretoolkit CI on main](https://github.com/pyiron/structuretoolkit/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/structuretoolkit/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![structuretoolkit docs](https://readthedocs.org/projects/structuretoolkit/badge/?version=latest)](https://readthedocs.org/projects/structuretoolkit/builds/) [![structuretoolkit coverage](https://codecov.io/gh/pyiron/structuretoolkit/graph/badge.svg)](https://codecov.io/gh/pyiron/structuretoolkit)
 
 <details>
 <summary>Open pull requests (7)</summary>
@@ -140,7 +140,7 @@ No open pull requests.
 
 ### [vaspparser](https://github.com/pyiron/vaspparser)
 
-[![vaspparser CI on main](https://github.com/pyiron/vaspparser/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/vaspparser/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![vaspparser docs](https://readthedocs.org/projects/vaspparser/badge/?version=latest)](https://readthedocs.org/projects/vaspparser/builds/)
+[![vaspparser CI on main](https://github.com/pyiron/vaspparser/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/vaspparser/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![vaspparser docs](https://readthedocs.org/projects/vaspparser/badge/?version=latest)](https://readthedocs.org/projects/vaspparser/builds/) [![vaspparser coverage](https://codecov.io/gh/pyiron/vaspparser/graph/badge.svg)](https://codecov.io/gh/pyiron/vaspparser)
 
 <details>
 <summary>Open pull requests (2)</summary>

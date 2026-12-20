@@ -54,7 +54,7 @@ def load_projects(config_path):
             r"[\w-]+/[\w.-]+", repository, flags=re.ASCII
         ):
             raise ValueError(f"Expected a GitHub owner/repo name, got {repository!r}.")
-        if not isinstance(badges, dict) or badges.keys() - {"ci_workflow", "readthedocs"}:
+        if not isinstance(badges, dict) or badges.keys() - {"ci_workflow", "readthedocs", "coverage"}:
             raise ValueError(f"Expected a mapping of badge settings for {repository}.")
         for key, value in badges.items():
             if not isinstance(value, str) or not re.fullmatch(r"[\w.-]+", value, flags=re.ASCII):
@@ -121,6 +121,13 @@ def render_dashboard(projects, pull_requests_by_repo):
             docs = f"https://readthedocs.org/projects/{slug}"
             badge_links.append(
                 f"[![{name} docs]({docs}/badge/?version=latest)]({docs}/builds/)"
+            )
+        if provider := badges.get("coverage"):
+            if provider != "codecov":
+                raise ValueError(f"Unsupported coverage provider for {repository}: {provider!r}.")
+            coverage = f"https://codecov.io/gh/{repository}"
+            badge_links.append(
+                f"[![{name} coverage]({coverage}/graph/badge.svg)]({coverage})"
             )
         if badge_links:
             lines.extend([" ".join(badge_links), ""])
