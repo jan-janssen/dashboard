@@ -129,7 +129,7 @@ No open pull requests.
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
 | [#570](https://github.com/pyiron/structuretoolkit/pull/570) | Upgrade Python version from 3.14 to 3.15 in CI | Draft | [Failing](https://github.com/pyiron/structuretoolkit/pull/570/checks) |
-| [#459](https://github.com/pyiron/structuretoolkit/pull/459) | stepped-slab generation with bulk-to-slab atom mapping, fractional filtering, and robust supercell construction | Draft | [Passing](https://github.com/pyiron/structuretoolkit/pull/459/checks) |
+| [#459](https://github.com/pyiron/structuretoolkit/pull/459) | stepped-slab generation with bulk-to-slab atom mapping, fractional filtering, and robust supercell construction | Draft | [No checks](https://github.com/pyiron/structuretoolkit/pull/459/checks) |
 | [#184](https://github.com/pyiron/structuretoolkit/pull/184) | Create mesh visualization | Draft | [No checks](https://github.com/pyiron/structuretoolkit/pull/184/checks) |
 | [#169](https://github.com/pyiron/structuretoolkit/pull/169) | Implement Fitsnap interface for SNAP and ACE | Draft | [No checks](https://github.com/pyiron/structuretoolkit/pull/169/checks) |
 | [#118](https://github.com/pyiron/structuretoolkit/pull/118) | Add utilities to compute structure clusters | Draft | [No checks](https://github.com/pyiron/structuretoolkit/pull/118/checks) |
