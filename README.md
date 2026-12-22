@@ -100,10 +100,11 @@ No open pull requests.
 [![pylammpsmpi CI on main](https://github.com/pyiron/pylammpsmpi/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/pylammpsmpi/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![pylammpsmpi docs](https://readthedocs.org/projects/pylammpsmpi/badge/?version=latest)](https://readthedocs.org/projects/pylammpsmpi/builds/) [![pylammpsmpi coverage](https://codecov.io/gh/pyiron/pylammpsmpi/graph/badge.svg)](https://codecov.io/gh/pyiron/pylammpsmpi)
 
 <details>
-<summary>Open pull requests (1)</summary>
+<summary>Open pull requests (2)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#523](https://github.com/pyiron/pylammpsmpi/pull/523) | Finalize Kokkos when the LAMMPS worker process exits | Open | [Passing](https://github.com/pyiron/pylammpsmpi/pull/523/checks) |
 | [#478](https://github.com/pyiron/pylammpsmpi/pull/478) | &#91;Bug&#93; Add tests for kokkos | Draft | [Failing](https://github.com/pyiron/pylammpsmpi/pull/478/checks) |
 
 </details>
