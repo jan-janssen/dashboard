@@ -66,10 +66,12 @@ No open pull requests.
 [![executorlib CI on main](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![executorlib docs](https://readthedocs.org/projects/executorlib/badge/?version=latest)](https://readthedocs.org/projects/executorlib/builds/) [![executorlib coverage](https://codecov.io/gh/pyiron/executorlib/graph/badge.svg)](https://codecov.io/gh/pyiron/executorlib)
 
 <details>
-<summary>Open pull requests (3)</summary>
+<summary>Open pull requests (5)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#1142](https://github.com/pyiron/executorlib/pull/1142) | &#91;Bug&#93; Fix block allocation worker dying on cancelled futures | Open | [Failing](https://github.com/pyiron/executorlib/pull/1142/checks) |
+| [#1141](https://github.com/pyiron/executorlib/pull/1141) | &#91;Bug&#93; Fix pending futures when one of multiple duplicate tasks is cancelled | Open | [Failing](https://github.com/pyiron/executorlib/pull/1141/checks) |
 | [#1133](https://github.com/pyiron/executorlib/pull/1133) | &#91;Bug&#93; Make cache key hashing deterministic for dynamically defined classes | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1133/checks) |
 | [#1073](https://github.com/pyiron/executorlib/pull/1073) | &#91;prototype&#93; asyncio control plane for BlockAllocationTaskScheduler | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1073/checks) |
 | [#1030](https://github.com/pyiron/executorlib/pull/1030) | &#91;Feature&#93; Nested executor | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1030/checks) |
