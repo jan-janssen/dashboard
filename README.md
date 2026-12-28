@@ -53,10 +53,11 @@ No open pull requests.
 [![atomistics CI on main](https://github.com/pyiron/atomistics/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/atomistics/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![atomistics docs](https://readthedocs.org/projects/atomistics/badge/?version=latest)](https://readthedocs.org/projects/atomistics/builds/) [![atomistics coverage](https://codecov.io/gh/pyiron/atomistics/graph/badge.svg)](https://codecov.io/gh/pyiron/atomistics)
 
 <details>
-<summary>Open pull requests (1)</summary>
+<summary>Open pull requests (2)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#796](https://github.com/pyiron/atomistics/pull/796) | Bump phonopy from 4.14.0 to 4.15.1 | Open | [Failing](https://github.com/pyiron/atomistics/pull/796/checks) |
 | [#450](https://github.com/pyiron/atomistics/pull/450) | Calculate thermal conductivity with phono3py | Draft | [Failing](https://github.com/pyiron/atomistics/pull/450/checks) |
 
 </details>
@@ -71,7 +72,7 @@ No open pull requests.
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
 | [#1142](https://github.com/pyiron/executorlib/pull/1142) | &#91;Bug&#93; Fix block allocation worker dying on cancelled futures | Open | [Failing](https://github.com/pyiron/executorlib/pull/1142/checks) |
-| [#1141](https://github.com/pyiron/executorlib/pull/1141) | &#91;Bug&#93; Fix pending futures when one of multiple duplicate tasks is cancelled | Open | [Failing](https://github.com/pyiron/executorlib/pull/1141/checks) |
+| [#1141](https://github.com/pyiron/executorlib/pull/1141) | &#91;Bug&#93; Fix pending futures when one of multiple duplicate tasks is cancelled | Open | [Passing](https://github.com/pyiron/executorlib/pull/1141/checks) |
 | [#1133](https://github.com/pyiron/executorlib/pull/1133) | &#91;Bug&#93; Make cache key hashing deterministic for dynamically defined classes | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1133/checks) |
 | [#1073](https://github.com/pyiron/executorlib/pull/1073) | &#91;prototype&#93; asyncio control plane for BlockAllocationTaskScheduler | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1073/checks) |
 | [#1030](https://github.com/pyiron/executorlib/pull/1030) | &#91;Feature&#93; Nested executor | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1030/checks) |
@@ -83,10 +84,12 @@ No open pull requests.
 [![lammpsparser CI on main](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![lammpsparser docs](https://readthedocs.org/projects/lammpsparser/badge/?version=latest)](https://readthedocs.org/projects/lammpsparser/builds/) [![lammpsparser coverage](https://codecov.io/gh/pyiron/lammpsparser/graph/badge.svg)](https://codecov.io/gh/pyiron/lammpsparser)
 
 <details>
-<summary>Open pull requests (7)</summary>
+<summary>Open pull requests (9)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#433](https://github.com/pyiron/lammpsparser/pull/433) | Annotate potential as str &#124; DataFrame &#124; Series in compatibility interfaces | Open | [Failing](https://github.com/pyiron/lammpsparser/pull/433/checks) |
+| [#434](https://github.com/pyiron/lammpsparser/pull/434) | Explain pyiron output units and warnings for unconverted quantities | Open | [Failing](https://github.com/pyiron/lammpsparser/pull/434/checks) |
 | [#427](https://github.com/pyiron/lammpsparser/pull/427) | Define algebra of potentials | Open | [Failing](https://github.com/pyiron/lammpsparser/pull/427/checks) |
 | [#430](https://github.com/pyiron/lammpsparser/pull/430) | Use ASE to write atomic and charge LAMMPS data files | Draft | [Failing](https://github.com/pyiron/lammpsparser/pull/430/checks) |
 | [#423](https://github.com/pyiron/lammpsparser/pull/423) | Add a standalone LammpsInteractive class for persistent simulations | Draft | [Passing](https://github.com/pyiron/lammpsparser/pull/423/checks) |
