@@ -53,11 +53,10 @@ No open pull requests.
 [![atomistics CI on main](https://github.com/pyiron/atomistics/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/atomistics/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![atomistics docs](https://readthedocs.org/projects/atomistics/badge/?version=latest)](https://readthedocs.org/projects/atomistics/builds/) [![atomistics coverage](https://codecov.io/gh/pyiron/atomistics/graph/badge.svg)](https://codecov.io/gh/pyiron/atomistics)
 
 <details>
-<summary>Open pull requests (2)</summary>
+<summary>Open pull requests (1)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
-| [#796](https://github.com/pyiron/atomistics/pull/796) | Bump phonopy from 4.14.0 to 4.15.1 | Open | [Failing](https://github.com/pyiron/atomistics/pull/796/checks) |
 | [#450](https://github.com/pyiron/atomistics/pull/450) | Calculate thermal conductivity with phono3py | Draft | [Failing](https://github.com/pyiron/atomistics/pull/450/checks) |
 
 </details>
@@ -67,12 +66,10 @@ No open pull requests.
 [![executorlib CI on main](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![executorlib docs](https://readthedocs.org/projects/executorlib/badge/?version=latest)](https://readthedocs.org/projects/executorlib/builds/) [![executorlib coverage](https://codecov.io/gh/pyiron/executorlib/graph/badge.svg)](https://codecov.io/gh/pyiron/executorlib)
 
 <details>
-<summary>Open pull requests (5)</summary>
+<summary>Open pull requests (3)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
-| [#1142](https://github.com/pyiron/executorlib/pull/1142) | &#91;Bug&#93; Fix block allocation worker dying on cancelled futures | Open | [Failing](https://github.com/pyiron/executorlib/pull/1142/checks) |
-| [#1141](https://github.com/pyiron/executorlib/pull/1141) | &#91;Bug&#93; Fix pending futures when one of multiple duplicate tasks is cancelled | Open | [Passing](https://github.com/pyiron/executorlib/pull/1141/checks) |
 | [#1133](https://github.com/pyiron/executorlib/pull/1133) | &#91;Bug&#93; Make cache key hashing deterministic for dynamically defined classes | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1133/checks) |
 | [#1073](https://github.com/pyiron/executorlib/pull/1073) | &#91;prototype&#93; asyncio control plane for BlockAllocationTaskScheduler | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1073/checks) |
 | [#1030](https://github.com/pyiron/executorlib/pull/1030) | &#91;Feature&#93; Nested executor | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1030/checks) |
@@ -130,10 +127,13 @@ No open pull requests.
 [![structuretoolkit CI on main](https://github.com/pyiron/structuretoolkit/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/structuretoolkit/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![structuretoolkit docs](https://readthedocs.org/projects/structuretoolkit/badge/?version=latest)](https://readthedocs.org/projects/structuretoolkit/builds/) [![structuretoolkit coverage](https://codecov.io/gh/pyiron/structuretoolkit/graph/badge.svg)](https://codecov.io/gh/pyiron/structuretoolkit)
 
 <details>
-<summary>Open pull requests (7)</summary>
+<summary>Open pull requests (10)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#604](https://github.com/pyiron/structuretoolkit/pull/604) | Bump phonopy from 4.15.1 to 4.16.0 | Open | [Failing](https://github.com/pyiron/structuretoolkit/pull/604/checks) |
+| [#602](https://github.com/pyiron/structuretoolkit/pull/602) | Symmetrize cartesian vectors correctly in non-orthogonal cells | Open | [Passing](https://github.com/pyiron/structuretoolkit/pull/602/checks) |
+| [#603](https://github.com/pyiron/structuretoolkit/pull/603) | Fix neighbor search and layers for left-handed cells | Open | [Passing](https://github.com/pyiron/structuretoolkit/pull/603/checks) |
 | [#570](https://github.com/pyiron/structuretoolkit/pull/570) | Upgrade Python version from 3.14 to 3.15 in CI | Draft | [Failing](https://github.com/pyiron/structuretoolkit/pull/570/checks) |
 | [#459](https://github.com/pyiron/structuretoolkit/pull/459) | stepped-slab generation with bulk-to-slab atom mapping, fractional filtering, and robust supercell construction | Draft | [No checks](https://github.com/pyiron/structuretoolkit/pull/459/checks) |
 | [#184](https://github.com/pyiron/structuretoolkit/pull/184) | Create mesh visualization | Draft | [No checks](https://github.com/pyiron/structuretoolkit/pull/184/checks) |
