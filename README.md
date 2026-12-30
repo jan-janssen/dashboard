@@ -66,10 +66,11 @@ No open pull requests.
 [![executorlib CI on main](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![executorlib docs](https://readthedocs.org/projects/executorlib/badge/?version=latest)](https://readthedocs.org/projects/executorlib/builds/) [![executorlib coverage](https://codecov.io/gh/pyiron/executorlib/graph/badge.svg)](https://codecov.io/gh/pyiron/executorlib)
 
 <details>
-<summary>Open pull requests (3)</summary>
+<summary>Open pull requests (4)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#1146](https://github.com/pyiron/executorlib/pull/1146) | Support batched() in dependency graph plotting and workflow export | Open | [Passing](https://github.com/pyiron/executorlib/pull/1146/checks) |
 | [#1133](https://github.com/pyiron/executorlib/pull/1133) | &#91;Bug&#93; Make cache key hashing deterministic for dynamically defined classes | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1133/checks) |
 | [#1073](https://github.com/pyiron/executorlib/pull/1073) | &#91;prototype&#93; asyncio control plane for BlockAllocationTaskScheduler | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1073/checks) |
 | [#1030](https://github.com/pyiron/executorlib/pull/1030) | &#91;Feature&#93; Nested executor | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1030/checks) |
@@ -81,11 +82,10 @@ No open pull requests.
 [![lammpsparser CI on main](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![lammpsparser docs](https://readthedocs.org/projects/lammpsparser/badge/?version=latest)](https://readthedocs.org/projects/lammpsparser/builds/) [![lammpsparser coverage](https://codecov.io/gh/pyiron/lammpsparser/graph/badge.svg)](https://codecov.io/gh/pyiron/lammpsparser)
 
 <details>
-<summary>Open pull requests (9)</summary>
+<summary>Open pull requests (8)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
-| [#433](https://github.com/pyiron/lammpsparser/pull/433) | Annotate potential as str &#124; DataFrame &#124; Series in compatibility interfaces | Open | [Failing](https://github.com/pyiron/lammpsparser/pull/433/checks) |
 | [#434](https://github.com/pyiron/lammpsparser/pull/434) | Explain pyiron output units and warnings for unconverted quantities | Open | [Failing](https://github.com/pyiron/lammpsparser/pull/434/checks) |
 | [#427](https://github.com/pyiron/lammpsparser/pull/427) | Define algebra of potentials | Open | [Failing](https://github.com/pyiron/lammpsparser/pull/427/checks) |
 | [#430](https://github.com/pyiron/lammpsparser/pull/430) | Use ASE to write atomic and charge LAMMPS data files | Draft | [Failing](https://github.com/pyiron/lammpsparser/pull/430/checks) |
@@ -131,9 +131,9 @@ No open pull requests.
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
-| [#604](https://github.com/pyiron/structuretoolkit/pull/604) | Bump phonopy from 4.15.1 to 4.16.0 | Open | [Failing](https://github.com/pyiron/structuretoolkit/pull/604/checks) |
-| [#602](https://github.com/pyiron/structuretoolkit/pull/602) | Symmetrize cartesian vectors correctly in non-orthogonal cells | Open | [Passing](https://github.com/pyiron/structuretoolkit/pull/602/checks) |
+| [#605](https://github.com/pyiron/structuretoolkit/pull/605) | Fix apply&#95;strain for non-cubic cells | Open | [Passing](https://github.com/pyiron/structuretoolkit/pull/605/checks) |
 | [#603](https://github.com/pyiron/structuretoolkit/pull/603) | Fix neighbor search and layers for left-handed cells | Open | [Passing](https://github.com/pyiron/structuretoolkit/pull/603/checks) |
+| [#602](https://github.com/pyiron/structuretoolkit/pull/602) | Symmetrize cartesian vectors correctly in non-orthogonal cells | Open | [Passing](https://github.com/pyiron/structuretoolkit/pull/602/checks) |
 | [#570](https://github.com/pyiron/structuretoolkit/pull/570) | Upgrade Python version from 3.14 to 3.15 in CI | Draft | [Failing](https://github.com/pyiron/structuretoolkit/pull/570/checks) |
 | [#459](https://github.com/pyiron/structuretoolkit/pull/459) | stepped-slab generation with bulk-to-slab atom mapping, fractional filtering, and robust supercell construction | Draft | [No checks](https://github.com/pyiron/structuretoolkit/pull/459/checks) |
 | [#184](https://github.com/pyiron/structuretoolkit/pull/184) | Create mesh visualization | Draft | [No checks](https://github.com/pyiron/structuretoolkit/pull/184/checks) |
