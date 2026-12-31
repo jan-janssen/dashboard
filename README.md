@@ -66,10 +66,11 @@ No open pull requests.
 [![executorlib CI on main](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/executorlib/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![executorlib docs](https://readthedocs.org/projects/executorlib/badge/?version=latest)](https://readthedocs.org/projects/executorlib/builds/) [![executorlib coverage](https://codecov.io/gh/pyiron/executorlib/graph/badge.svg)](https://codecov.io/gh/pyiron/executorlib)
 
 <details>
-<summary>Open pull requests (4)</summary>
+<summary>Open pull requests (5)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#1151](https://github.com/pyiron/executorlib/pull/1151) | &#91;Bug&#93; Resolve futures in lists, tuples and dictionaries for all executors | Open | [Passing](https://github.com/pyiron/executorlib/pull/1151/checks) |
 | [#1146](https://github.com/pyiron/executorlib/pull/1146) | Support batched() in dependency graph plotting and workflow export | Open | [Passing](https://github.com/pyiron/executorlib/pull/1146/checks) |
 | [#1133](https://github.com/pyiron/executorlib/pull/1133) | &#91;Bug&#93; Make cache key hashing deterministic for dynamically defined classes | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1133/checks) |
 | [#1073](https://github.com/pyiron/executorlib/pull/1073) | &#91;prototype&#93; asyncio control plane for BlockAllocationTaskScheduler | Draft | [Failing](https://github.com/pyiron/executorlib/pull/1073/checks) |
@@ -102,10 +103,12 @@ No open pull requests.
 [![pylammpsmpi CI on main](https://github.com/pyiron/pylammpsmpi/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/pylammpsmpi/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![pylammpsmpi docs](https://readthedocs.org/projects/pylammpsmpi/badge/?version=latest)](https://readthedocs.org/projects/pylammpsmpi/builds/) [![pylammpsmpi coverage](https://codecov.io/gh/pyiron/pylammpsmpi/graph/badge.svg)](https://codecov.io/gh/pyiron/pylammpsmpi)
 
 <details>
-<summary>Open pull requests (2)</summary>
+<summary>Open pull requests (4)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#524](https://github.com/pyiron/pylammpsmpi/pull/524) | &#91;Fix&#93; Remove the tilt when an orthogonal cell follows a skewed one | Open | [Failing](https://github.com/pyiron/pylammpsmpi/pull/524/checks) |
+| [#525](https://github.com/pyiron/pylammpsmpi/pull/525) | &#91;Fix&#93; ASE interface: stress in parallel and one core with an executor | Open | [Failing](https://github.com/pyiron/pylammpsmpi/pull/525/checks) |
 | [#523](https://github.com/pyiron/pylammpsmpi/pull/523) | Finalize Kokkos when the LAMMPS worker process exits | Open | [Passing](https://github.com/pyiron/pylammpsmpi/pull/523/checks) |
 | [#478](https://github.com/pyiron/pylammpsmpi/pull/478) | &#91;Bug&#93; Add tests for kokkos | Draft | [Failing](https://github.com/pyiron/pylammpsmpi/pull/478/checks) |
 
