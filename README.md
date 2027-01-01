@@ -24,10 +24,12 @@ No open pull requests.
 [![mailsort CI on main](https://github.com/jan-janssen/mailsort/actions/workflows/unittest.yml/badge.svg?branch=main&event=push)](https://github.com/jan-janssen/mailsort/actions/workflows/unittest.yml?query=branch%3Amain+event%3Apush) [![mailsort docs](https://readthedocs.org/projects/mailsort/badge/?version=latest)](https://readthedocs.org/projects/mailsort/builds/) [![mailsort coverage](https://codecov.io/gh/jan-janssen/mailsort/graph/badge.svg)](https://codecov.io/gh/jan-janssen/mailsort)
 
 <details>
-<summary>Open pull requests (2)</summary>
+<summary>Open pull requests (4)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#39](https://github.com/jan-janssen/mailsort/pull/39) | Search IMAP folders in UID ranges, so large folders can be synced | Open | [Passing](https://github.com/jan-janssen/mailsort/pull/39/checks) |
+| [#38](https://github.com/jan-janssen/mailsort/pull/38) | Compare label ids, not names, when moving messages | Open | [Passing](https://github.com/jan-janssen/mailsort/pull/38/checks) |
 | [#37](https://github.com/jan-janssen/mailsort/pull/37) | &#91;pre-commit.ci&#93; pre-commit autoupdate | Open | [Passing](https://github.com/jan-janssen/mailsort/pull/37/checks) |
 | [#33](https://github.com/jan-janssen/mailsort/pull/33) | Consistently call mail folders 'folder' in the API and database | Draft | [Passing](https://github.com/jan-janssen/mailsort/pull/33/checks) |
 
@@ -53,10 +55,12 @@ No open pull requests.
 [![atomistics CI on main](https://github.com/pyiron/atomistics/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/atomistics/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![atomistics docs](https://readthedocs.org/projects/atomistics/badge/?version=latest)](https://readthedocs.org/projects/atomistics/builds/) [![atomistics coverage](https://codecov.io/gh/pyiron/atomistics/graph/badge.svg)](https://codecov.io/gh/pyiron/atomistics)
 
 <details>
-<summary>Open pull requests (1)</summary>
+<summary>Open pull requests (3)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#803](https://github.com/pyiron/atomistics/pull/803) | &#91;Fix&#93; Consider the orientation of the crystal in the elastic workflow | Open | [Failing](https://github.com/pyiron/atomistics/pull/803/checks) |
+| [#802](https://github.com/pyiron/atomistics/pull/802) | Bump numpy from 2.5.5 to 2.6.0 | Open | [Failing](https://github.com/pyiron/atomistics/pull/802/checks) |
 | [#450](https://github.com/pyiron/atomistics/pull/450) | Calculate thermal conductivity with phono3py | Draft | [Failing](https://github.com/pyiron/atomistics/pull/450/checks) |
 
 </details>
@@ -83,10 +87,11 @@ No open pull requests.
 [![lammpsparser CI on main](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/lammpsparser/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![lammpsparser docs](https://readthedocs.org/projects/lammpsparser/badge/?version=latest)](https://readthedocs.org/projects/lammpsparser/builds/) [![lammpsparser coverage](https://codecov.io/gh/pyiron/lammpsparser/graph/badge.svg)](https://codecov.io/gh/pyiron/lammpsparser)
 
 <details>
-<summary>Open pull requests (8)</summary>
+<summary>Open pull requests (9)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#435](https://github.com/pyiron/lammpsparser/pull/435) | Bump numpy from 2.5.5 to 2.6.0 | Open | [Failing](https://github.com/pyiron/lammpsparser/pull/435/checks) |
 | [#434](https://github.com/pyiron/lammpsparser/pull/434) | Explain pyiron output units and warnings for unconverted quantities | Open | [Failing](https://github.com/pyiron/lammpsparser/pull/434/checks) |
 | [#427](https://github.com/pyiron/lammpsparser/pull/427) | Define algebra of potentials | Open | [Failing](https://github.com/pyiron/lammpsparser/pull/427/checks) |
 | [#430](https://github.com/pyiron/lammpsparser/pull/430) | Use ASE to write atomic and charge LAMMPS data files | Draft | [Failing](https://github.com/pyiron/lammpsparser/pull/430/checks) |
@@ -130,10 +135,11 @@ No open pull requests.
 [![structuretoolkit CI on main](https://github.com/pyiron/structuretoolkit/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/structuretoolkit/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![structuretoolkit docs](https://readthedocs.org/projects/structuretoolkit/badge/?version=latest)](https://readthedocs.org/projects/structuretoolkit/builds/) [![structuretoolkit coverage](https://codecov.io/gh/pyiron/structuretoolkit/graph/badge.svg)](https://codecov.io/gh/pyiron/structuretoolkit)
 
 <details>
-<summary>Open pull requests (10)</summary>
+<summary>Open pull requests (11)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#606](https://github.com/pyiron/structuretoolkit/pull/606) | Bump numpy from 2.5.5 to 2.6.0 | Open | [Failing](https://github.com/pyiron/structuretoolkit/pull/606/checks) |
 | [#605](https://github.com/pyiron/structuretoolkit/pull/605) | Fix apply&#95;strain for non-cubic cells | Open | [Passing](https://github.com/pyiron/structuretoolkit/pull/605/checks) |
 | [#603](https://github.com/pyiron/structuretoolkit/pull/603) | Fix neighbor search and layers for left-handed cells | Open | [Passing](https://github.com/pyiron/structuretoolkit/pull/603/checks) |
 | [#602](https://github.com/pyiron/structuretoolkit/pull/602) | Symmetrize cartesian vectors correctly in non-orthogonal cells | Open | [Passing](https://github.com/pyiron/structuretoolkit/pull/602/checks) |
@@ -152,10 +158,11 @@ No open pull requests.
 [![vaspparser CI on main](https://github.com/pyiron/vaspparser/actions/workflows/pipeline.yml/badge.svg?branch=main&event=push)](https://github.com/pyiron/vaspparser/actions/workflows/pipeline.yml?query=branch%3Amain+event%3Apush) [![vaspparser docs](https://readthedocs.org/projects/vaspparser/badge/?version=latest)](https://readthedocs.org/projects/vaspparser/builds/) [![vaspparser coverage](https://codecov.io/gh/pyiron/vaspparser/graph/badge.svg)](https://codecov.io/gh/pyiron/vaspparser)
 
 <details>
-<summary>Open pull requests (2)</summary>
+<summary>Open pull requests (3)</summary>
 
 | PR | Title | State | CI |
 | --- | --- | --- | --- |
+| [#213](https://github.com/pyiron/vaspparser/pull/213) | Bump numpy from 2.5.5 to 2.6.0 | Open | [Failing](https://github.com/pyiron/vaspparser/pull/213/checks) |
 | [#13](https://github.com/pyiron/vaspparser/pull/13) | Benchmark pymatgen notebook | Draft | [No checks](https://github.com/pyiron/vaspparser/pull/13/checks) |
 | [#86](https://github.com/pyiron/vaspparser/pull/86) | adding a test file for vasp md calculations using vasp64 | Draft | [No checks](https://github.com/pyiron/vaspparser/pull/86/checks) |
 
